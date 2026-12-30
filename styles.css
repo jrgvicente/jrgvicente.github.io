@@ -192,150 +192,82 @@ ul li a:hover { text-decoration: underline; }
 
 
 /* ============================================================
-   TARJETAS DE PROYECTOS
+   TARJETAS DE PROYECTOS (cuadrícula compacta)
    ============================================================ */
 .projects {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
     gap: 20px;
-    justify-content: center;
     margin-top: 20px;
 }
-
-/* Tarjeta de proyecto */
 .project-card {
-    background-color: #fff;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
     border: 1px solid #ddd;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
     overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: box-shadow 0.2s ease;
 }
-.project-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+.project-card:hover { box-shadow: 0 6px 12px rgba(0,0,0,0.12); }
+.project-media {
+    display: block;
+    aspect-ratio: 16 / 9;
+    background: #fff;
+    border-bottom: 1px solid #eee;
 }
-.project-card p {
-	text-align: justify;
-	margin-right: 25px;
+.project-media img,
+.project-media video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
-
-/* Estado del proyecto */
 .project-status {
-    font-size: 12px;
-    font-weight: bold;
-    padding: 4px 8px;
-    border-radius: 12px;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
     color: white;
     text-transform: uppercase;
-	margin-left: 15px;
 }
 .finished { background: #3498DB; }
 .ongoing { background: #E67E22; }
-
-/* Título del proyecto */
-.project-title {
-    display: block;
-    padding: 15px;
-    font-size: 20px;
-    font-weight: bold;
-    color: #333;
-    text-decoration: none;
-    background-color: #f7f7f7;
-    text-align: left;
+body a.project-title {
+    padding: 12px 14px 6px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: #2C3E50;
 }
-.project-title:hover { color: #3498DB; }
-
-/* Contenido del proyecto */
-.project-content {
-    display: flex;
-    padding: 15px;
-}
-.project-image {
-    flex: 1;
-    max-width: 300px;
-    margin-right: 15px;
-}
-.project-image img {
-    width: 100%;
-    height: auto;
-    border-radius: 5px;
-}
-
-
-.project-video {
-    flex: 1;
-    max-width: 300px;
-    margin-right: 15px;
-}
-.project-video video {
-    width: 100%;
-    height: auto;
-    border-radius: 5px;
-}
-
-
-
-
-.project-summary { flex: 2; }
-.project-summary p {
+body a.project-title:hover { color: #3498DB; }
+.project-card p {
+    padding: 0 14px;
     font-size: 14px;
+    line-height: 1.5;
     color: #555;
-    line-height: 1.6;
 }
-
-
-
-/* Pills / botones de proyectos */
 .project-links {
-    margin-top: 10px;
     display: flex;
-    gap: 8px;
     flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+    padding: 12px 14px 14px;
 }
-
 .project-pill {
     font-size: 12px;
     font-weight: 600;
-    padding: 4px 10px;
+    padding: 3px 10px;
     border-radius: 20px;
-    background-color: #eef3f8;
-    color: #2C3E50;
-    text-decoration: none;
+    background: #eef3f8;
     border: 1px solid #d0dbe5;
-    transition: all 0.2s ease;
 }
-
-/* Hover */
-.project-pill:hover {
-    background-color: #3498DB;
-    color: white;
-    border-color: #3498DB;
-}
-
-
-/* ============================================================
-   RESPONSIVE: TARJETAS DE PROYECTOS
-   ============================================================ */
-@media (max-width: 768px) {
-    .project-content {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .project-image {
-        max-width: 100%;
-        margin-right: 0;
-        margin-bottom: 15px;
-    }
-
-    .project-summary {
-        flex: unset;
-        width: 100%;
-        text-align: justify;
-    }
-}
-
+body a.project-pill { color: #2C3E50; }
+body a.project-pill:hover { background: #3498DB; border-color: #3498DB; color: white; }
 
 
 /* ============================================================

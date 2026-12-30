@@ -1,10 +1,16 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Jorge Vicente</title>
+    <title>Jorge Vicente | PhD Student in Control Systems, University of Zaragoza</title>
+    <meta name="description" content="PhD student at the University of Zaragoza working on modeling, estimation, optimization and control of mechatronic and electromechanical systems.">
+    <link rel="canonical" href="https://jrgvicente.github.io/">
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://jrgvicente.github.io/">
+    <meta property="og:title" content="Jorge Vicente | PhD Student in Control Systems, University of Zaragoza">
+    <meta property="og:description" content="PhD student at the University of Zaragoza working on modeling, estimation, optimization and control of mechatronic and electromechanical systems.">
     <link rel="stylesheet" href="styles.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -63,7 +69,7 @@
             </p>
             <br>
             <p>
-                I received the B.S. Degree in Industrial Technologies Engineering in 2022, and the M.S. degree in Industrial Engineering in 2024 from the University of Zaragoza, Zaragoza, Spain, where I am presently working toward the Ph.D. degree in Systems Engineering and Computer Science. My current research interests include modeling, estimation, optimization, and control of mechatronics and electromechanical systems.
+                I received the B.S. Degree in Industrial Engineering Technology in 2022, and the M.S. degree in Industrial Engineering in 2024 from the University of Zaragoza, Zaragoza, Spain, where I am presently working toward the Ph.D. degree in Systems Engineering and Computer Science. My current research interests include modeling, estimation, optimization, and control of mechatronics and electromechanical systems.
             </p>
             <br>
             <p>
@@ -82,152 +88,60 @@
 <section id="proyectos">
     <h2>Projects</h2>
     <hr>
-	
-	<div class="projects">
-    
-
-	<div class="project-card">
-        <a href="Drones_sliding.html" class="project-title">Sliding into Balance: Sliding payloads in Dual-UAV Transportation<span class="project-status ongoing">ongoing</span></a>
-        <div class="project-content">
-			
-			<div class="project-video">
-				<video autoplay loop muted playsinline>
-					<source src="videos/dron_desliza_intro.mp4" type="video/mp4">
-					Your browser does not support HTML5 video.
-				</video>
-			</div>
-			
-			
-			
-            <div class="project-summary">
-                <p>In this work, we examine cooperative payload transport using two drones connected by a single cable with a sliding payload. Compared to traditional fixed setups, this configuration automatically equalizes rope tension, doubles the payload’s reachable workspace, and significantly improves system stability under wind disturbances.</p>
-				
-				
-							
-				
-				<div class="project-links">
-				<a href="Drones_sliding.html" class="project-pill">WEB</a>					
-				<a href="#DronesDeslizan_art" class="project-pill">PREPRINT</a>					
-				</div>
-				
-		
+    <div class="projects">
+        <article class="project-card">
+            <a href="Drones_sliding.html" class="project-media" aria-label="Sliding into Balance: Sliding payloads in Dual-UAV Transportation"><video autoplay loop muted playsinline><source src="videos/dron_desliza_intro.mp4" type="video/mp4"></video></a>
+            <span class="project-status ongoing">ongoing</span>
+            <a href="Drones_sliding.html" class="project-title">Sliding into Balance: Sliding payloads in Dual-UAV Transportation</a>
+            <p>Two drones share a cable with a sliding payload, which balances tension and improves stability in wind.</p>
+            <div class="project-links">
+                <a href="Drones_sliding.html" class="project-pill">WEB</a>
+                <a href="#DronesDeslizan_art" class="project-pill">PREPRINT</a>
             </div>
-        </div>		
-		
-    </div> 
+        </article>
 
-	
-	
-	
-	<div class="project-card">
-        <a href="Grua3D_trajectories.html" class="project-title">Flatness-based trajectory planning for 3D overhead cranes with friction compensation and collision avoidance<span class="project-status ongoing">ongoing</span></a>
-        <div class="project-content">
-            <div class="project-image">
-                 <a href="Grua3D_trajectories.html"> <img src="images/proyecto3DCrane_trayectorias.png" alt="trajectories proj. image"> </a>
+        <article class="project-card">
+            <a href="Grua3D_trajectories.html" class="project-media" aria-label="Flatness-based trajectory planning for 3D overhead cranes with friction compensation and collision avoidance"><img src="images/proyecto3DCrane_trayectorias.png" alt="" loading="lazy"></a>
+            <span class="project-status ongoing">ongoing</span>
+            <a href="Grua3D_trajectories.html" class="project-title">Flatness-based trajectory planning for 3D overhead cranes with friction compensation and collision avoidance</a>
+            <p>Time-optimal crane trajectories that account for friction and avoid collisions.</p>
+            <div class="project-links">
+                <a href="Grua3D_trajectories.html" class="project-pill">WEB</a>
+                <a href="#trayectoriasPG_art" class="project-pill">PREPRINT</a>
             </div>
-            <div class="project-summary">
-                <p>In this work, we present a time-optimal trajectory generation method for 3D overhead cranes using differential flatness. Our approach incorporates complex physical constraints like nonlinear friction and collision avoidance for both the payload and rope. We demonstrate that modeling friction is crucial for avoiding actuator saturation and collisions, ensuring fast, safe, and reliable crane operations.</p>
-				
-				
-			<div class="project-links">
-			<a href="Grua3D_trajectories.html" class="project-pill">WEB</a>
-			<a href="#trayectoriasPG_art" class="project-pill">PREPRINT</a>					
-			</div>
-				
-		
+        </article>
+
+        <article class="project-card">
+            <a href="Grua3D_model.html" class="project-media" aria-label="A hybrid dynamic model and parameter estimation method for accurately simulating overhead cranes with friction"><video autoplay loop muted playsinline><source src="videos/crane_model_video1.mp4" type="video/mp4"></video></a>
+            <a href="Grua3D_model.html" class="project-title">A hybrid dynamic model and parameter estimation method for accurately simulating overhead cranes with friction</a>
+            <p>Accurate simulation of 3D cranes with friction, with step-by-step parameter estimation.</p>
+            <div class="project-links">
+                <a href="Grua3D_model.html" class="project-pill">WEB</a>
+                <a href="https://github.com/jrgvicente/Crane3DSim" class="project-pill" target="_blank" rel="noopener">GITHUB</a>
+                <a href="#modeladoPG_art" class="project-pill">PAPER</a>
             </div>
-        </div>		
-		
-    </div> 
-	
-	
-	
-	
-	<div class="project-card">
-        <a href="Grua3D_model.html" class="project-title">A hybrid dynamic model and parameter estimation method for accurately simulating overhead cranes with friction</a>
-        <div class="project-content">
-			
-			<div class="project-video">
-				<video autoplay loop muted playsinline>
-					<source src="videos/crane_model_video1.mp4" type="video/mp4">
-					Your browser does not support HTML5 video.
-				</video>
-			</div>
-			
-			
-			
-            <div class="project-summary">
-                <p>This paper presents a new approach to accurately simulating 3D overhead cranes with friction. Although nonlinear friction dynamics has a significant impact on these systems, accurately modeling this phenomenon in simulations is a significant challenge. Furthermore, we present a step-by-step algorithm for the comprehensive estimation of all unknown system parameters, including friction. This methodology is based on Bayesian Linear Regression and Least Squares (LS) estimations.</p>
-				
-				
-				<div class="project-links">
-				<a href="Grua3D_model.html" class="project-pill">WEB</a>
-				<a href="https://github.com/jrgvicente/Crane3DSim" target="_blank" rel="noopener noreferrer" class="project-pill">GITHUB</a>	
-				<a href="#modeladoPG_art" class="project-pill">PAPER</a>					
-				</div>
-				
-		
+        </article>
+
+        <article class="project-card">
+            <a href="NNparameter.html" class="project-media" aria-label="Parameter estimation in low-cost devices using neural networks"><img src="images/proyectoRedes1.png" alt="" loading="lazy"></a>
+            <a href="NNparameter.html" class="project-title">Parameter estimation in low-cost devices using neural networks</a>
+            <p>A neural network estimates the parameters of each device from a single experiment.</p>
+            <div class="project-links">
+                <a href="NNparameter.html" class="project-pill">WEB</a>
             </div>
-        </div>		
-		
-    </div> 
-	
-		
+        </article>
 
-
-	<div class="project-card">
-			<a href="NNparameter.html" class="project-title">Parameter estimation in low-cost devices using neural networks</a>
-			<div class="project-content">
-				<div class="project-image">
-					<a href="NNparameter.html"> <img src="images/proyectoRedes1.png" alt="Parameter estimation image"> </a>
-				</div>
-				<div class="project-summary">
-					<p>This work introduces a neural network-based approach for the rapid and automated estimation of parameters in nonlinear physical systems.  It addresses the challenge of manufacturing variability in mass-produced low-cost devices, where physical tolerances can lead to significant differences between individual units, complicating modeling and control.  The proposed method uses convolutional layers to process temporal signals, extracting relevant features, and dense layers to calculate the system's parameters.  This approach enables efficient parameter estimation from a single experiment, offering advantages in industrial settings where speed and automation are critical.</p>
-					
-				<div class="project-links">
-					<a href="NNparameter.html" class="project-pill">WEB</a>			
-				</div>
-						
-					
-					
-					
-				</div>
-			</div>		
-			
-		</div>
-
-
-
-	<div class="project-card">
-			<a href="Microfluidics.html" class="project-title">Dynamic modeling, parameter estimation and predictive control of a microfluidic system</a>
-			
-			<div class="project-content">
-				<div class="project-image">
-					<a href="Microfluidics.html"> <img src="images/proyectoMF.png" alt="Microfluidics project image"> </a>
-				</div>
-				<div class="project-summary">
-					<p>This work tackles the challenge of precisely controlling fluid flow in microfluidic systems, essential tools in diverse scientific domains. It presents a model predictive controller (MPC) for accurate regulation and addresses the need for adaptability by exploring techniques to estimate key system parameters. This allows the MPC to adjust to changes, such as different fluids, with the research demonstrating system identifiability and implementing noise mitigation, validated experimentally to confirm effective parameter estimation and controller updates.</p>
-								
-
-				
-				<div class="project-links">
-					<a href="Microfluidics.html" class="project-pill">WEB</a>					
-					<a href="#MF_RIAI24" class="project-pill">PAPER</a>
-				</div>
-								
-				
-				
-				</div>
-			</div>		
-			
-		</div>
-
-
-   
-</div>
+        <article class="project-card">
+            <a href="Microfluidics.html" class="project-media" aria-label="Dynamic modeling, parameter estimation and predictive control of a microfluidic system"><img src="images/proyectoMF.png" alt="" loading="lazy"></a>
+            <a href="Microfluidics.html" class="project-title">Dynamic modeling, parameter estimation and predictive control of a microfluidic system</a>
+            <p>Predictive control of fluid flow that adapts by estimating key system parameters.</p>
+            <div class="project-links">
+                <a href="Microfluidics.html" class="project-pill">WEB</a>
+                <a href="#MF_RIAI24" class="project-pill">PAPER</a>
+            </div>
+        </article>
+    </div>
 </section>
-
-
 
 <section id="publicaciones">
   <div class="publicaciones">
